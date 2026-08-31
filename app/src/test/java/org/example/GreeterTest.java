@@ -7,6 +7,7 @@ class GreeterTest {
   @Test
   void itHasAGreeting() {
     Greeter greeter = new Greeter();
-    assertEquals(greeter.getGreeting(), "Hello World!");
+    assertEquals("Hello World!", greeter.getGreeting());
+    assertNotNull(greeter.getGreeting());
   }
 }

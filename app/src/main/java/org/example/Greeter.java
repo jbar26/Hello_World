@@ -1,7 +1,8 @@
 package org.example;
 
 public class Greeter {
-  public String getGreeting() {
+  public String getGreeting()
+  {
       return "Hello World!";
   }
 }
